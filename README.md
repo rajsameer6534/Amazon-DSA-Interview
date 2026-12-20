@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0542-01-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0739-daily-temperatures) |
+| [0766-toeplitz-matrix](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0766-toeplitz-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0881-boats-to-save-people) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0542-01-matrix) |
+| [0766-toeplitz-matrix](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/0994-rotting-oranges) |
 | [1463-cherry-pickup-ii](https://github.com/rajsameer6534/Amazon-DSA-Interview/tree/master/1463-cherry-pickup-ii) |
 ## Hash Table
